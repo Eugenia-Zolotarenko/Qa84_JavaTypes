@@ -30,5 +30,30 @@ public class MainJavaTypes {
 
         String str = "Hallo";
         String str1 = str;
+        String str2 = str1;
+
+        System.out.println("str= Hallo:");
+        System.out.println("str= " + str);
+        System.out.println("str1= " + str1);
+        System.out.println("str2= " + str2);
+        System.out.println(" ");
+
+        str = "Bye";
+
+        System.out.println("str= Bye:");
+
+        System.out.println("str= " + str);
+        System.out.println("str1= " + str1);
+        System.out.println("str2= " + str2);
+        System.out.println(" ");
+
+        str2 = str;
+        System.out.println("str2= str:");
+        System.out.println("str= " + str);
+        System.out.println("str1= " + str1);
+        System.out.println("str2= " + str2);
+
+        str1 = null;
+
      }
 }
