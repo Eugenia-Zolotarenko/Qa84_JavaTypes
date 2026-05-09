@@ -46,6 +46,7 @@ public class MainJavaTypes {
         System.out.println("str1= " + str1);
         System.out.println("str2= " + str2);
         System.out.println(" ");
+        System.out.println(" ");
 
         str2 = str;
         System.out.println("str2= str:");
